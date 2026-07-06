@@ -1,0 +1,58 @@
+{
+  "name": "arkpr.ts",
+  "version": "0.1.0",
+  "description": "Arknights API wrapper for Node.js",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "arkpr.ts": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "arknights",
+    "arkprts",
+    "yostar",
+    "api",
+    "wrapper",
+    "client",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graybearr/ArkPR.ts.git"
+  },
+  "homepage": "https://github.com/graybearr/ArkPR.ts#readme",
+  "bugs": {
+    "url": "https://github.com/graybearr/ArkPR.ts/issues"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "tsc -p tsconfig.json && node --test tests/*.test.ts",
+    "cli": "node --experimental-strip-types src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "tar": "^7.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "license": "GPL-3.0-only"
+}
